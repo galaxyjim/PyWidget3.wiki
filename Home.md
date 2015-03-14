@@ -2,8 +2,16 @@
 
 #Roadmap
 ## release 1. bug fixes.
+
+port to python 3. fix overlapping windows.
+
 ## release 2. enhance.
+
+new widgets, themes
+
 ## release 3. port.
+
+extend support beyond pyglet.
 
 #Why
 tkinter is good. portable. always there. mature.  
