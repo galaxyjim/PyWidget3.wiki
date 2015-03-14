@@ -1,0 +1,23 @@
+#Welcome to the PyWidget3 wiki!
+
+#Roadmap
+## release 1. bug fixes.
+## release 2. enhance.
+## release 3. port.
+
+#Why
+tkinter is good. portable. always there. mature.  
+but tkinter canvas cannot, as of this writing, draw antialiased lines. total deal breaker.
+
+pyopengl requires a c/c++ compiler. 
+
+wxwidgets does not support python 3, though it is in development.
+
+pyglet loads easily and is porable, but has no gui.
+
+many gui libraries are complex and invasive.
+the original pywidget was simple to use, but needed a little tlc.
+
+
+
+
