@@ -21,9 +21,9 @@ pyopengl requires a c/c++ compiler.
 
 wxwidgets does not support python 3, though it is in development.
 
-pyglet loads easily and is porable, but has no gui.
+pyglet loads easily and is portable, but has no gui.
 
-many gui libraries are complex and invasive.
+many gui libraries are complex and have a large learning curve.
 the original pywidget was simple to use, but needed a little tlc.
 
 
