@@ -1,5 +1,7 @@
 #Welcome to the PyWidget3 wiki!
 
+developer notes: [DevloperWorkflow](https://github.com/galaxyjim/PyWidget3/wiki/Developer-work-flow)
+
 #Roadmap
 ## release 1. bug fixes.
 
