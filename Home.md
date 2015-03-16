@@ -1,6 +1,6 @@
 #Welcome to the PyWidget3 wiki!
 
-##developer notes
+##Developer notes
 [DeveloperWorkflow](https://github.com/galaxyjim/PyWidget3/wiki/Developer-work-flow)
 
 #Roadmap
